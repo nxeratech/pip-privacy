@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Pip Privacy Policy</title>
+  <style>
+    :root {
+      color: #202124;
+      background: #ffffff;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    body { margin: 0; }
+    main { max-width: 760px; margin: 0 auto; padding: 48px 24px 72px; }
+    h1, h2 { line-height: 1.25; }
+    h1 { margin: 0 0 8px; font-size: 2rem; }
+    h2 { margin-top: 2rem; font-size: 1.25rem; }
+    .updated { color: #5f6368; margin-top: 0; }
+    a { color: #167c64; }
+    li + li { margin-top: 0.45rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Pip Privacy Policy</h1>
+    <p class="updated">Last updated: 1 August 2026</p>
+
+    <p>
+      Pip is a calm day-planning app operated by NXeraTech, a sole trader based
+      in Dublin, Ireland. This policy explains what information Pip handles,
+      why it is used, where it goes, and the choices available to you.
+    </p>
+
+    <h2>Information kept on your device</h2>
+    <p>Pip stores the following information locally on your device:</p>
+    <ul>
+      <li>your brain dumps and the plans and tasks created from them;</li>
+      <li>task state, timers, parked tasks, completed and past days;</li>
+      <li>the struggles and planning window selected during onboarding;</li>
+      <li>app preferences, including reminder and guidance settings; and</li>
+      <li>a random installation identifier used to authenticate requests and apply usage limits.</li>
+    </ul>
+    <p>
+      Pip does not currently provide an account, cloud sync, or device-to-device
+      backup. The local information is removed when the app is uninstalled,
+      subject to how your Android device manages app storage.
+    </p>
+
+    <h2>Brain dumps and AI processing</h2>
+    <p>
+      When you ask Pip to make or reshape a plan, the text you typed or dictated
+      is sent off your device over HTTPS to Pip's Cloudflare Worker at
+      api.nxeratech.ie. The Worker sends the brain dump and relevant context to
+      the configured model provider, currently OpenAI, so the requested plan,
+      first step, or repair can be generated.
+    </p>
+    <p>
+      Relevant context can include your selected struggles, planning window,
+      local date, day and time of day, how many tasks were completed yesterday,
+      and the tasks involved in a repair. The Worker does not store raw brain
+      dump text or generated plan text in its usage logs. The model provider
+      processes the content under its own data-processing terms.
+    </p>
+
+    <h2>Voice input</h2>
+    <p>
+      If you use voice input, Android's speech-recognition service processes the
+      microphone audio. NXeraTech does not directly receive or store the audio.
+      The resulting transcript is treated like typed brain-dump text when you
+      submit it to Pip.
+    </p>
+
+    <h2>Usage, quota, and diagnostic information</h2>
+    <p>
+      Pip's Worker stores limited operational information in Cloudflare KV so it
+      can authenticate requests, enforce daily allowances, understand feature
+      use, and diagnose model behaviour. This can include request identifiers,
+      model and token-usage metadata, allowance counters, dates, and non-text
+      analytics such as event name, task position, a duration bucket, typed or
+      voice input mode, and prior-plan count. Task titles and brain-dump text are
+      not included in analytics events.
+    </p>
+    <p>
+      Short-lived authentication and allowance records are normally retained for
+      about two to three days. Model-usage and related operational records are
+      normally retained for about 35 days. Analytics events are retained for 90
+      days.
+    </p>
+
+    <h2>Reports you send</h2>
+    <p>
+      Settings includes an in-app form for reporting a generated plan or task.
+      When you send a report, Pip sends the selected plan or task text, your
+      comment, the plan or task identifier, the app build identifier, the time
+      submitted, and a one-way SHA-256 hash of your installation identifier to
+      NXeraTech's Cloudflare Worker. Pip does not add the original brain dump to
+      the report.
+    </p>
+    <p>
+      Reports are stored in a dedicated Cloudflare KV namespace for up to 180
+      days so NXeraTech can review and act on them. Worker logs contain report
+      metadata such as the report identifier, target type, and submission time,
+      but not the selected response text or your comment.
+    </p>
+
+    <h2>Notifications and permissions</h2>
+    <p>
+      Pip may ask for microphone permission for voice input and notification
+      permission so it is ready for future morning reminders. No morning
+      reminder is scheduled in the current version. You can turn notifications
+      on or off in Android's app notification settings. Pip does not request
+      location, camera, or contacts access.
+    </p>
+
+
+    <h2>Why this information is used</h2>
+    <p>
+      NXeraTech processes the content you submit because it is necessary to
+      provide the planning features you request. Limited usage, security, and
+      diagnostic information is processed for NXeraTech's legitimate interests
+      in operating, protecting, and improving Pip. Content reports are processed
+      to review safety and quality concerns. Information may also be processed
+      where needed to comply with a legal obligation.
+    </p>
+
+    <h2>Service providers and international transfers</h2>
+    <p>Pip relies on the following service providers:</p>
+    <ul>
+      <li>Cloudflare, for the Worker, request handling, and KV storage;</li>
+      <li>OpenAI, for model processing used to generate and reshape plans;</li>
+      <li>GitHub Pages, to host this privacy policy; and</li>
+      <li>Google Play and Android, for app distribution, permissions, and device services.</li>
+    </ul>
+    <p>
+      These providers may process information outside Ireland or the European
+      Economic Area. Where required, NXeraTech relies on appropriate contractual
+      and legal safeguards used by those providers for international transfers.
+    </p>
+
+    <h2>Payments, advertising, and sharing</h2>
+    <p>
+      Pip does not currently process purchases and does not show advertising.
+      Pip does not sell your personal information. Information is shared only
+      with the service providers needed to operate the features described above,
+      or where required by law. This policy will be updated before Play Billing
+      or materially different data use is introduced.
+    </p>
+
+    <h2>Your choices and rights</h2>
+    <p>
+      You can edit or delete tasks and past days in Pip and can remove local app
+      data by uninstalling the app. You can control microphone and notification
+      permissions in Android settings. Depending on applicable law, you may also
+      have rights to request access, correction, deletion, restriction, or a copy
+      of personal information held by NXeraTech, and to object or complain to a
+      data-protection authority.
+    </p>
+    <p>
+      Because Pip has no user account and uses a random installation identifier,
+      please include enough detail for NXeraTech to locate a report if you contact
+      us about it. Some requests may require verification.
+    </p>
+
+    <h2>Children</h2>
+    <p>Pip is not directed to children under 13.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>
+      This policy may change as Pip develops. The current version and its update
+      date will remain available at this page.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      Questions or privacy requests can be sent to
+      <a href="mailto:nxeratech@gmail.com">nxeratech@gmail.com</a>.
+    </p>
+  </main>
+</body>
+</html>
