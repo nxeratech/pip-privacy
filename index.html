@@ -95,11 +95,13 @@
       Cloud so NXeraTech can understand where people leave the core planning
       loop. These events cover opening the app or composer, creating a plan,
       opening, submitting, or accepting a repair, closing the day, and showing
-      or dismissing the paywall.
+      or dismissing the paywall. They also cover enabling or disabling the
+      morning reminder, changing its hour, and tapping the reminder.
     </p>
     <p>
       A plan-created event includes only the number of tasks and whether the
-      input method was typed or voice. Events may also include a random
+      input method was typed or voice. A reminder-time event includes the hour
+      only, not the minute. Events may also include a random
       analytics identifier and basic app, device, and operating-system details
       added by the analytics service. Pip never sends brain-dump text, task or
       plan content, repair descriptions, or other user input to PostHog. Session
@@ -131,10 +133,12 @@
     <h2>Notifications and permissions</h2>
     <p>
       Pip may ask for microphone permission for voice input and notification
-      permission so it is ready for future morning reminders. No morning
-      reminder is scheduled in the current version. You can turn notifications
-      on or off in Android's app notification settings. Pip does not request
-      location, camera, or contacts access.
+      permission if you choose to turn on the morning reminder. When enabled,
+      Pip schedules one local notification each morning at the time you choose.
+      It cancels that morning's notification after a plan is created. You can
+      change the time or turn the reminder off in Pip's Settings, and can also
+      turn notifications off in Android's app notification settings. Pip does
+      not request exact-alarm, location, camera, or contacts access.
     </p>
 
 
