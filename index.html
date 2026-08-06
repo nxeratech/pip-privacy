@@ -25,7 +25,7 @@
 <body>
   <main>
     <h1>Pip Privacy Policy</h1>
-    <p class="updated">Last updated: 1 August 2026</p>
+    <p class="updated">Last updated: 6 August 2026</p>
 
     <p>
       Pip is a calm day-planning app operated by NXeraTech, a sole trader based
@@ -39,7 +39,7 @@
       <li>your brain dumps and the plans and tasks created from them;</li>
       <li>task state, timers, parked tasks, completed and past days;</li>
       <li>the struggles and planning window selected during onboarding;</li>
-      <li>app preferences, including reminder and guidance settings; and</li>
+      <li>app preferences, including reminder, guidance, and analytics settings; and</li>
       <li>a random installation identifier used to authenticate requests and apply usage limits.</li>
     </ul>
     <p>
@@ -72,7 +72,7 @@
       submit it to Pip.
     </p>
 
-    <h2>Usage, quota, and diagnostic information</h2>
+    <h2>Worker usage, quota, and diagnostic information</h2>
     <p>
       Pip's Worker stores limited operational information in Cloudflare KV so it
       can authenticate requests, enforce daily allowances, understand feature
@@ -87,6 +87,29 @@
       about two to three days. Model-usage and related operational records are
       normally retained for about 35 days. Analytics events are retained for 90
       days.
+    </p>
+
+    <h2>Anonymous product analytics</h2>
+    <p>
+      Pip can send a small set of anonymous product-usage events to PostHog EU
+      Cloud so NXeraTech can understand where people leave the core planning
+      loop. These events cover opening the app or composer, creating a plan,
+      opening, submitting, or accepting a repair, closing the day, and showing
+      or dismissing the paywall.
+    </p>
+    <p>
+      A plan-created event includes only the number of tasks and whether the
+      input method was typed or voice. Events may also include a random
+      analytics identifier and basic app, device, and operating-system details
+      added by the analytics service. Pip never sends brain-dump text, task or
+      plan content, repair descriptions, or other user input to PostHog. Session
+      replay and automatic event capture are disabled.
+    </p>
+    <p>
+      Anonymous usage analytics are on by default. You can stop future events
+      at any time in Settings, under Privacy, by turning off “Share anonymous
+      usage analytics”. The setting is stored on your device and does not affect
+      Pip's planning features.
     </p>
 
     <h2>Reports you send</h2>
@@ -119,7 +142,7 @@
     <p>
       NXeraTech processes the content you submit because it is necessary to
       provide the planning features you request. Limited usage, security, and
-      diagnostic information is processed for NXeraTech's legitimate interests
+      diagnostic and anonymous product-usage information is processed for NXeraTech's legitimate interests
       in operating, protecting, and improving Pip. Content reports are processed
       to review safety and quality concerns. Information may also be processed
       where needed to comply with a legal obligation.
@@ -130,6 +153,7 @@
     <ul>
       <li>Cloudflare, for the Worker, request handling, and KV storage;</li>
       <li>OpenAI, for model processing used to generate and reshape plans;</li>
+      <li>PostHog EU Cloud, for anonymous product analytics;</li>
       <li>GitHub Pages, to host this privacy policy; and</li>
       <li>Google Play and Android, for app distribution, permissions, and device services.</li>
     </ul>
@@ -141,17 +165,19 @@
 
     <h2>Payments, advertising, and sharing</h2>
     <p>
-      Pip does not currently process purchases and does not show advertising.
-      Pip does not sell your personal information. Information is shared only
-      with the service providers needed to operate the features described above,
-      or where required by law. This policy will be updated before Play Billing
-      or materially different data use is introduced.
+      Purchases and subscriptions are processed by Google Play. Pip sends the
+      purchase token and product details to its Worker so entitlement can be
+      verified, but NXeraTech does not receive your payment-card details. Pip
+      does not show advertising or sell your personal information. Information
+      is shared only with the service providers needed to operate the features
+      described above, or where required by law.
     </p>
 
     <h2>Your choices and rights</h2>
     <p>
       You can edit or delete tasks and past days in Pip and can remove local app
-      data by uninstalling the app. You can control microphone and notification
+      data by uninstalling the app. You can stop future anonymous usage events
+      from Settings, under Privacy. You can control microphone and notification
       permissions in Android settings. Depending on applicable law, you may also
       have rights to request access, correction, deletion, restriction, or a copy
       of personal information held by NXeraTech, and to object or complain to a
