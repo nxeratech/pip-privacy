@@ -25,7 +25,7 @@
 <body>
   <main>
     <h1>Pip Privacy Policy</h1>
-    <p class="updated">Last updated: 6 August 2026</p>
+    <p class="updated">Last updated: 25 August 2026</p>
 
     <p>
       Pip is a calm day-planning app operated by NXeraTech, a sole trader based
@@ -66,10 +66,18 @@
 
     <h2>Voice input</h2>
     <p>
-      If you use voice input, Android's speech-recognition service processes the
-      microphone audio. NXeraTech does not directly receive or store the audio.
-      The resulting transcript is treated like typed brain-dump text when you
-      submit it to Pip.
+      If you use voice input, Pip records up to five minutes of microphone audio
+      into a temporary file in the app's cache. When you stop recording, Pip
+      sends the complete recording over HTTPS to Pip's Cloudflare Worker. The
+      Worker sends it to OpenAI solely to produce the transcript that Pip shows
+      in your editable brain dump.
+    </p>
+    <p>
+      The temporary file on your device is deleted as soon as Pip has read it
+      for the request. Pip and NXeraTech do not retain the recording in Worker
+      storage, a database, analytics, or logs. OpenAI processes the recording
+      under its own data-processing terms. The returned transcript is handled
+      in the same way as brain-dump text you type yourself.
     </p>
 
     <h2>Worker usage, quota, and diagnostic information</h2>
@@ -156,7 +164,7 @@
     <p>Pip relies on the following service providers:</p>
     <ul>
       <li>Cloudflare, for the Worker, request handling, and KV storage;</li>
-      <li>OpenAI, for model processing used to generate and reshape plans;</li>
+      <li>OpenAI, for voice transcription and model processing used to generate and reshape plans;</li>
       <li>PostHog EU Cloud, for anonymous product analytics;</li>
       <li>GitHub Pages, to host this privacy policy; and</li>
       <li>Google Play and Android, for app distribution, permissions, and device services.</li>
