@@ -25,7 +25,7 @@
 <body>
   <main>
     <h1>Pip Privacy Policy</h1>
-    <p class="updated">Last updated: 25 August 2026</p>
+    <p class="updated">Last updated: 1 September 2026</p>
 
     <p>
       Pip is a calm day-planning app operated by NXeraTech, a sole trader based
@@ -66,18 +66,33 @@
 
     <h2>Voice input</h2>
     <p>
-      If you use voice input, Pip records up to five minutes of microphone audio
-      into a temporary file in the app's cache. When you stop recording, Pip
-      sends the complete recording over HTTPS to Pip's Cloudflare Worker. The
-      Worker sends it to OpenAI solely to produce the transcript that Pip shows
-      in your editable brain dump.
+      Pip records audio only when you tap the microphone to start voice input.
+      It records for up to five minutes. When you tap the microphone again to
+      stop, Pip sends the complete recording securely to Pip's Cloudflare Worker
+      and then to OpenAI. The recording is used only to turn your speech into
+      text.
     </p>
     <p>
       The temporary file on your device is deleted as soon as Pip has read it
-      for the request. Pip and NXeraTech do not retain the recording in Worker
-      storage, a database, analytics, or logs. OpenAI processes the recording
-      under its own data-processing terms. The returned transcript is handled
-      in the same way as brain-dump text you type yourself.
+      for the request. Pip does not store the recording on its server, in a
+      database, in analytics, or in logs. OpenAI does not use audio sent through
+      its API to train or improve its models unless NXeraTech chooses to share
+      API data. NXeraTech's OpenAI sharing settings are disabled and NXeraTech
+      has not opted in to share this data.
+    </p>
+    <p>
+      OpenAI's general API policy allows data from some API features to be kept
+      in abuse-monitoring logs for up to 30 days. OpenAI currently lists its
+      audio-transcription service, which Pip uses, as having no abuse-monitoring
+      or application-state retention.
+    </p>
+    <p>
+      The returned transcript appears in the same editable brain-dump box. It is
+      not submitted automatically. You can change or delete it before asking Pip
+      to make a plan. If you type without tapping the microphone, Pip does not
+      record or send any audio. After transcription, voice input is handled in
+      the same way as text you typed yourself. Nothing else about Pip's data
+      handling changes because you used voice input.
     </p>
 
     <h2>Worker usage, quota, and diagnostic information</h2>
